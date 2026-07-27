@@ -23,3 +23,8 @@ Cryo-EM data is one of the largest users of analytical data storage on campus, s
 ### Data Cleanup Guide
 
 Structa Bio Inc. (the company behind CryoSPARC) have a good guide about data management. Please follow it here: [Guide---Data Cleanup](https://guide.cryosparc.com/setup-configuration-and-management/software-system-guides/guide-data-cleanup-v4.3)
+
+### Processing data on the 'ESS' University storage system
+
+Your data is only mounted during a compute job (_i.e._ `sinteractive`). 
+During that job navigate to your data and run `disk-use` (_i.e._ [dust](https://terminaltrove.com/dust/)) to rapdily see where all the space is going. 

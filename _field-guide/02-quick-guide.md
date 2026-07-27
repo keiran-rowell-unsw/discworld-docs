@@ -181,7 +181,7 @@ We have installed the **user-friendly** ‘too long didn’t read' community man
 The manual pages examples will often tell you what you need for simple uses without having to wait for an admin to become free.
 {: .notice--danger}
 
-WMost command line tools also self-document, you add `--help` after them to see what they do.
+Most command line tools also self-document, you add `--help` after them to see what they do.
 {: .notice--info}
 
 ---
@@ -257,7 +257,7 @@ See [STATE CODES](https://slurm.schedmd.com/job_state_codes.html), `R` is runnin
 🤖 Just ask for what you need, with a bit of overhead so your job won’t run out of time or RAM
 {: .notice--warning}
 
-These requests follow an `#SBATCH` line that lists each resource
+These requests are placed after `#SBATCH` line that lists each resource in your job script
 
 |  **Resource**                   |  **Meaning**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 |:---------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------|
