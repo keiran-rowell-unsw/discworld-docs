@@ -257,16 +257,20 @@ See [STATE CODES](https://slurm.schedmd.com/job_state_codes.html), `R` is runnin
 🤖 Just ask for what you need, with a bit of overhead so your job won’t run out of time or RAM
 {: .notice--warning}
 
-Put the resources you need as `--flags` after `sinteractive`
+These requests follow an `#SBATCH` line that lists each resource
 
 |  **Resource**                   |  **Meaning**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 |:---------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------|
 | `--job-name="descriptive-name"` | Purely for your records.                                                                                                                                 |
-| `-time=1:30:30`                 | Time duration to hold onto resources. (`hr:min:sec`)                                                                                                     |
+| `--time=1:30:30`                 | Time duration to hold onto resources. (`hr:min:sec`)                                                                                                     |
 | `--mem=20GB`                    | Your RAM. That is, the memory needed to keep the program running. You just have to measure the consumption in a test job to avoid your program crashing. |
 | `--cpus-per-task=4`             | How many central processing units to run your program on in paralllel.                                                                                   |
 | `--gres=gpu:<model>:1`          | Since GPUs are expensive, you need to ask for the number as generic resource (`gres`). `<model>` is optional; if you know if you need a big one or a small one you can specify here. Otherwise `--gres=gpu:<num_gpus>` is fine.                                                                                                                                           |
 | `--array=<indexes>`<br>  `--array=0-N`<br>  `--array=0,5,20-25`<br>  `--array=0-25:5`<br>  `--array=0-25%5` | 🪄 Advanced users may set up many *many* jobs differing by one parameter. Arrays excel here.<br> <br>Run subjobs number `0`➔_N_<br> Run jobs number `0, 5, 20➔25`<br> Run jobs with step size `:5`, _i.e_ `0, 5, 10, 15, 20, 25..`<br> Run jobs `0➔25`, but only run maximum 5-at-at time, to avoid overwhelming the queue<br><br> Please read the [SLURM Array manual page](https://slurm.schedmd.com/job_array.html) |
+
+Put the resources you need as `--flags` after `sinteractive`, separated by spaces no '=', _e.g._ sinteractive --mem 20Gb --time 12:00:00
+{: .notice-info}
+
 
 ---
 
