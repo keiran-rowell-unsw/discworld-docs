@@ -11,7 +11,7 @@ sidebar:
 
 ### The Gates 🚪
 {: data-toc="🚪 Login"}
-There are two ways to pass through the gates of your laptop on Discworld:
+There are two ways to pass through the gates of your laptop onto Discworld:
 
 1. **Through a webportal** 
 2. **Via the command line**
@@ -21,9 +21,9 @@ There are two ways to pass through the gates of your laptop on Discworld:
 
 These ways of accessing the GPUs serve different purposes: 
  
-1. Provides convenience and a visual multi-program interface during an interactive session. But, by its very nature is less flexible (some programs aren’t supported, many don’t even have an interface).
+1. **Webportal** Provides convenience and a visual multi-program interface during an interactive session. But, by its very nature is less flexible (some programs aren’t supported, many don’t even have an interface).
 
-2. Involves some learning and involves installing a suitable terminal on your laptop, but is *far* more flexible and opens up the possibility of more powerful calculations, ‘set-and-forget’ longer running jobs, and more effective job queuing and control.
+2. **Command line:** Involves some learning and involves installing a suitable terminal on your laptop, but is *far* more flexible and opens up the possibility of more powerful calculations, ‘set-and-forget’ longer running jobs, and more effective job queuing and control.
 
 **To access the webportal**: go to [portal.discworld.analytical.unsw.edu.au](http://portal.discworld.analytical.unsw.edu.au)
 
@@ -42,7 +42,7 @@ UNSW Research Technology Services has a guide [here](https://docs.restech.unsw.e
 
 - **Passwords:** Access _via_ zID and zPass. _You do not set a new password_ 
     
-🗝️ In a Discworld new user onboarding session, we will set you up with a securely encrypted key access per device; the same public-private key access that protects the internet servers every day. The world is moving away through passwords, like [passkeys](https://safety.google/authentication/passkey/) are now replacing password fields in web logins.
+🗝️ In a Discworld new user onboarding session, we can set you up with a securely encrypted key access per device; the same public-private key access that protects the internet servers every day. The world is moving away through passwords, like [passkeys](https://safety.google/authentication/passkey/) are now replacing password fields in web logins.
 <br><br> We would prefer you use this secure device-to-device key.  
 {: .notice--info}
  
@@ -72,7 +72,8 @@ If those seem to be missing letters, that’s because they *are*. You’ll type 
 
 `rm` is DANGEROUS. It is a COMPLETE DELETION.
 {: .notice--danger}
-We provide a `saferm` that will ask for confirmation, if you're a beginner. **Don't get used to it**, other systems will _immediately_ execute a delete and the file will be <u>gone</u>. 
+We provide a `saferm` that will ask for confirmation, if you're a beginner.<br>
+**Don't get used to it**, other systems will _immediately_ execute a delete and the file will be <u>gone</u>. 
 {: .notice--success}
 
 
@@ -80,11 +81,15 @@ We provide a `saferm` that will ask for confirmation, if you're a beginner. **Do
 #### Discworld `command` shortcuts
 
 These are <u>non-standard commands</u> to help you get started.<br> 
-You can see what the 'true' `command` is running `type command` in your shell
+You can see what the 'true' `command` is by running `type command` in your shell
 {: .notice--warning}
 
 📂 Folders are called `directories` in Linux land  
-🧭 `paths` are as `/full/path/to/file`. The slashes `/` separate folders, like in your file browser. <br>There are some shorthands: `.`=‘here’, `./`=‘here folder’, `../`=‘folder above’, `~`='home folder'<br>
+🧭 `paths` are as `/full/path/to/file`. The slashes `/` separate folders, like in your file browser. 
+
+There are some shorthands: `.`=‘here’, `./`=‘here folder’, `../`=‘folder above’, `~`='home folder'<br>
+{: .notice--info}
+
 🏠 `cd /home` = `cd ~`; takes you home quickly<br>
 ↩️ `cd -` will take you back to the last folder you were in<br>
 ⬆️ Up arrow (`↑`) goes back through your shell commands<br>
@@ -114,7 +119,7 @@ Be very careful who you  share **'group' or 'other' write access** with
 
 You can control the permissions (of your own stuff):
 - `chmod` – change (file) mode. One of the `ch` change commands; to change file `permissions` 
-- `chmod` works on the corresponding `u`,`g`,`o` letters I've listed under the left-listed permissions 
+- `chmod` works on the corresponding `u`,`g`,`o` letters I've left-listed under `rwx` permissions 
 
 Use `chmod+` to add permisions, `chmod-` to subtract, `chmod=` to set them to something new<br>
 `chmod g-r myfile` will remove the ability for anyone in the `group` to read that file.
@@ -134,7 +139,6 @@ Use `chmod+` to add permisions, `chmod-` to subtract, `chmod=` to set them to so
 📑 `search-word` will look for a word (or a string of letters) inside the list of files given to it<br>
 
 ---
-
 📝 `edit` will open a file you can 'just type' into: `edit my_file.txt` 
 
 Control+S to save, Control+Q to quit.
@@ -210,7 +214,7 @@ We think these are nicer and faster, but if you want to change any of these subs
 What’s nice is you can easily share scripts from others and make your own, check out:   
 `python fasta_fixed-width_to_single-line.py --help`  
 
-It uses the powerful international [BioPython](https://biopython.org/) module that understands biological files in a cleanly.
+It uses the powerful international [BioPython](https://biopython.org/) module that understands biological file processing cleanly.
 {: .notice--sucess}
 
 ---
