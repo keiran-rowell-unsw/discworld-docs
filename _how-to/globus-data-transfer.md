@@ -146,6 +146,8 @@ Dedicated data mover servers exist to transfer your data onto the university cen
 {: .notice--info}
 
 While capacity is being added, transfers may be limited by total data pipeline until dedicated physical networking is configured. 
+{: .notice--danger}
+
 
 #### UNSW-EMU
 A dedicated mapped `collection` exists that maps to `/data/lab/<lab_name>` to manage a lab group's data and interface with the `cryotem` instrumentation 
@@ -162,8 +164,11 @@ Keywords: (not set)
 ``` 
 
 #### Discworld StructBio /User Data
-A dedicated `collection` exists that maps to `/data/ess/<zID>` to cleanly structral data transfer from _external_ sources to UNSW `zID@ad.unsw.edu.au` email address.
+A dedicated `collection` exists that maps to your User data in `/data/ess/<zID>` to cleanly transfer strucural data from _external_ sources to UNSW `zID@ad.unsw.edu.au` email address.
 {: .notice--info}
+
+In the `Path` field put `/<zID>` to access the folder named by your zID
+{: .notice--success}
 ```
 Subscribed Mapped Collection (GCS) on ResTech (gd1) 
 Owner: 9d5f4d54-e4b6-4834-9122-a4bef7ef7732@clients.auth.globus.org 
