@@ -157,6 +157,7 @@ Domain: m-ff62ba.88a567.36fe.gaccess.io
 Description: (not set)  
 Organization: The University of New South Wales (UNSW) 
 Department: EMU
+Contact Email: restech-admin@groups.unsw.edu.au
 Subscription: University of New South Wales
 Keywords: (not set) 
 ``` 
@@ -170,10 +171,11 @@ In the `Path` field put `/<zID>` to access the folder named by your zID
 ```
 Subscribed Mapped Collection (GCS) on ResTech (gd1) 
 Owner: 9d5f4d54-e4b6-4834-9122-a4bef7ef7732@clients.auth.globus.org 
-Domain: m-XXXXXX.88a567.36fe.gaccess.io 
+Domain: m-65f199.88a567.36fe.gaccess.io 
 Description: External Structural Biology data (crystallography, cryo, beamline, etc) endpoint for UNSW researchers 
-Organization: UNSW Mark Wainwright Analytical Centre  
-Department: Structural Biology Facility 
+Organization: The University of New South Wales (UNSW)  
+Department: EMU
+Contact Email: sbf@unsw.edu.au 
 Subscription: University of New South Wales
 Keywords: Discworld, MWAC, structural-biology, cryoEM, crystallography 
 ``` 

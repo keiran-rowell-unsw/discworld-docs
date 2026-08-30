@@ -5,8 +5,6 @@ classes: wide
 toc: false
 ---
 
-**What to expect from the pilot:** Testing phase will a stable clustered `CryoSPARC` and `Relion`
-
 For support inquiries email [sbf+discworld@unsw.edu.au](mailto:support.discworld@sbf.unsw.edu.au), please **read the guide first**.
 {: .notice--info}
 
