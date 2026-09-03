@@ -58,7 +58,7 @@ plugins:
 author:
   name   : "Discworld"
   avatar : "/assets/images/kurma.png"
-  bio    : "Straight from the turtle's mouth"
+  bio    : "Discworld Updates"
   links:
     - label: "Website"
       icon: "fas fa-fw fa-link"
@@ -66,13 +66,13 @@ author:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/unsw-edu-au"
-    - label: "DOI"
+    - label: "DOI [TBD]"
       icon: "fa-solid fa-book-open"
       url: "TBD"
 
 footer:
   links:
-    - label: "DOI"
+    - label: "DOI [TBD]"
       icon: "fa-solid fa-book-open"
       url: "https://TBD"
     - label: "UNSW Research Infrastructure"
