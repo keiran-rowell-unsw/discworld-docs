@@ -5,6 +5,4 @@ layout: single
 classes: wide
 ---
 
-_Currently undergoing expansion, will be updated with total count_
-
-** Human Acknowledgements & Funding **:
+_Currently undergoing expansion, will be updated with details, as well as funding and acknowledgements_
