@@ -5,6 +5,6 @@ layout: single
 classes: wide
 ---
 
-🤖 _Bleep-bloop_ under construction
+[Currently undergoing expansion, will be updated with total server count]
 
 ** Human Acknowledgements & Funding **:
