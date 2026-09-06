@@ -190,16 +190,16 @@ Most command line tools also self-document, you add `--help` after them to see w
 
 ---
 
-#### Basic command line (`zsh`) shell improvements.
+#### Basic command line shell improvements.
 
-We’ve moved to a modern user-friendly shell by default _for the login experience_. This gives you colours, autocomplete _etc_. For `command shell scripts` from elsewhere, you will need to tell the command prompt to run the standard shell:  `bash script.sh`  
+We’ve added some helpers ffor user-friendly shell by default _for the login experience_. This gives you colours, autocomplete _etc_. For `command shell scripts` from elsewhere, you will need to tell the command prompt to run the standard shell:  `bash script.sh`  
 We’ve but `hello_discworld.sh` in your `/home`, you’ll see it specifies at the top that it uses `bash` to run the script. 
 
 Have a try with `bash hello_discworld.sh` on the command line, since it’s tiny. <u>Please queue big programs</u>
 {: .notice--info}
 
 
-If you really don’t like `zsh` you can ask us to change your default shell with `chsh` ('change shell')<br>
+If you'd like to change your default shell you can ask us to change your default shell with `chsh` ('change shell')<br>
 🦀 We’ve swapped some classic `commands` for new ones. For example `disk-use` secretly runs the `dust` program (a modern 'disk use' [`du`] reporting tool programmed in [Rust](https://rust-lang.org/))'.<br>
 This swapped is implemented through `aliases` in your shell settings (how we gave you custom `command`s).<br>
 We think these are nicer and faster, but if you want to change any of these substitutions, feel free to edit your personal aliases <https://www.howtogeek.com/439736/how-to-create-aliases-and-shell-functions-on-linux/>
